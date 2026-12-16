@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/quickproxy-banner.jpg" alt="QuickProxy Banner" width="100%" />
+
 # QuickProxy for Android
 
 **Paste your HTTP/HTTPS or SOCKS5 proxy and route all phone traffic in one tap.**
