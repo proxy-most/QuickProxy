@@ -1,0 +1,11 @@
+.gradle/
+.kotlin/
+build/
+app/build/
+.idea/
+*.iml
+local.properties
+.cxx/
+app/.cxx/
+app/src/main/jniLibs/
+*.apk
